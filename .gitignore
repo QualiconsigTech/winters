@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Security hygiene
+.env
+.env.*
+!.env.example
